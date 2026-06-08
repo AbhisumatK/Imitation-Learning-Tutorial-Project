@@ -870,6 +870,7 @@ GameObject:
   - component: {fileID: 9199276856247243093}
   - component: {fileID: 7031527597600856932}
   - component: {fileID: 5147699714661920863}
+  - component: {fileID: 5891319836132874559}
   m_Layer: 0
   m_Name: Albert
   m_TagString: Untagged
@@ -1024,7 +1025,7 @@ MonoBehaviour:
   m_Model: {fileID: 0}
   m_InferenceDevice: 0
   m_BehaviorType: 0
-  m_BehaviorName: MoveToBall
+  m_BehaviorName: MoveToBall-i
   TeamId: 0
   m_UseChildSensors: 1
   m_UseChildActuators: 1
@@ -1081,6 +1082,22 @@ MonoBehaviour:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
   MaxStep: 0
+--- !u!114 &5891319836132874559
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4270923139433552984}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2902496c0120472b90269f94a0aec7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.ML-Agents::Unity.MLAgents.Demonstrations.DemonstrationRecorder
+  Record: 0
+  NumStepsToRecord: 0
+  DemonstrationName: BasicDemo
+  DemonstrationDirectory: Demos
 --- !u!1 &4458404994736538516
 GameObject:
   m_ObjectHideFlags: 0
